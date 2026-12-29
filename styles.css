@@ -129,7 +129,6 @@ a.figure-source:hover{text-decoration:underline;text-underline-offset:3px;color:
 
 /* Light-background research schematics: retain the full figure at every screen size. */
 .research-figure .figure-frame,.research-detail .research-feature>.research-figure .figure-frame{aspect-ratio:3/2;background:#fff;border-color:var(--line)}
-.figure-source a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;font-weight:600}
-.research-card .research-figure figcaption{min-height:86px}
-@media(max-width:880px){.research-card .research-figure figcaption{min-height:106px}}
+.research-card .research-figure figcaption{min-height:65px}
+@media(max-width:880px){.research-card .research-figure figcaption{min-height:85px}}
 @media(max-width:620px){.research-card .research-figure figcaption{min-height:0}}
